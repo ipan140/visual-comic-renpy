@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 196: expected statement.
+    e
+     ^
+
+Ren'Py Version: Ren'Py 8.3.0.24041501+nightly
+Wed Apr 17 00:54:43 2024
